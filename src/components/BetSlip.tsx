@@ -159,7 +159,7 @@ export function BetSlip({
               </div>
               <h3 className="text-xl text-gray-300 mb-2">No Bets Selected</h3>
               <p className="text-gray-500 text-sm">
-                Add bets from the sports section to get started
+                Add bets from the sports section
               </p>
             </div>
           ) : (
@@ -219,7 +219,7 @@ export function BetSlip({
                           />
                           {bet.stake && bet.stake > 0 && (
                             <div className="text-right">
-                              <div className="text-xs text-gray-400">Returns</div>
+                              <div className="text-xs text-gray-400">Return</div>
                               <div className="text-sm font-bold text-green-400">
                                 ${(bet.stake * bet.odds).toFixed(2)}
                               </div>
@@ -242,7 +242,7 @@ export function BetSlip({
             <div className="space-y-3">
               <div className="flex items-center gap-2 mb-2">
                 <TrendingUp className="w-4 h-4 text-green-400" />
-                <span className="font-semibold text-green-400">Bet Summary</span>
+                <span className="font-semibold text-green-400">Bet Slip Summary</span>
               </div>
               
               <div className="grid grid-cols-2 gap-4 text-sm">
